@@ -30,6 +30,7 @@ causes the program to parse the name and draw the corresponding molecular struct
 
 ### Simple Compound
 
+`3-hydroxypentanedial`
 <!-- Add your simple molecule screenshot here -->
 
 ![Simple molecule](images/simple.png)
@@ -38,6 +39,7 @@ causes the program to parse the name and draw the corresponding molecular struct
 
 ### Multiple Bonds and Substituents
 
+`4-bromo-3-chloro-2,6-dimethylhepta-1,5-dien-3-yne`
 <!-- Add your complex molecule screenshot here -->
 
 ![Complex molecule](images/complex.png)
@@ -46,6 +48,7 @@ causes the program to parse the name and draw the corresponding molecular struct
 
 ### Halogen Substituents
 
+`1,2-dibromo-3,4-dichloro-5-fluoro-6-iodooctane`
 <!-- Add your halogen example screenshot here -->
 
 ![Halogen example](images/halogens.png)
